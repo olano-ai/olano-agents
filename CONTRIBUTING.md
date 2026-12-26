@@ -399,7 +399,8 @@ Contributors who make significant contributions will be:
 
 ### For New Contributors
 
-- [README.md](README.md) - Overview and agent catalog
+- [README.md](README.md) - Overview
+- [Specialist roster](docs/roster.md) - Every agent, by area. Add a row here for a new agent
 - [Example: Frontend Developer](engineering/engineering-frontend-developer.md) - Well-structured agent example
 - [Example: Reddit Community Builder](marketing/marketing-reddit-community-builder.md) - Great personality example
 - [Example: Whimsy Injector](design/design-whimsy-injector.md) - Creative specialist example
