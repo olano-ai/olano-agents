@@ -8,9 +8,10 @@
 
 **187 specialists and 20 teams for engineering, design, marketing, sales, support and more.**
 
-[![License MIT](https://img.shields.io/badge/license-MIT-ff5a26?labelColor=161614)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/olano-ai/olano-agents?style=flat&color=ff5a26&labelColor=161614)](https://github.com/olano-ai/olano-agents/stargazers)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-ff5a26?labelColor=161614)](CONTRIBUTING.md)
+[![License MIT](https://img.shields.io/badge/license-MIT-2b6cb0?labelColor=161614)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/olano-ai/olano-agents?style=flat&color=2b6cb0&labelColor=161614)](https://github.com/olano-ai/olano-agents/stargazers)
+[![Clones](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Folano-ai%2Folano%2Fstats%2Folano-agents%2Fbadges%2Fclones.json&color=2b6cb0&labelColor=161614)](#clones)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-2b6cb0?labelColor=161614)](CONTRIBUTING.md)
 
 [**Quick start**](#quick-start-with-olano) · [**Demo**](#watch-the-demo) · [**Pick an agent**](#pick-an-agent) · [**Pick a team**](#pick-a-team) · [**Other tools**](#use-with-other-tools) · [**Contribute**](#contributing)
 
@@ -143,6 +144,14 @@ See the [integration overview](integrations/README.md) for formats and install l
 | `teams/<team>.json5` | A supervisor, its specialists and the team's integrations |
 
 Treat the instructions as a starting point and edit them for your own work.
+
+## Star history
+
+[![Star history chart](https://api.star-history.com/svg?repos=olano-ai/olano-agents&type=Date)](https://star-history.com/#olano-ai/olano-agents&Date)
+
+## Clones
+
+<img src="https://raw.githubusercontent.com/olano-ai/olano/stats/olano-agents/charts/traffic.svg" alt="Cumulative clones for olano-ai/olano-agents since the first recorded day">
 
 ## Contributing
 
